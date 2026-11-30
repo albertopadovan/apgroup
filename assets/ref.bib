@@ -1,13 +1,53 @@
+### Conventions (this file also feeds the CV in OverleafProjects/Resume)
+###   article entries      = published journal papers (website: Journal Articles)
+###   unpublished entries  = public preprints such as arXiv (website: Preprints)
+###   misc entries         = submitted work that is not public yet (CV only, not on the website)
+###   incollection entries = talks; keywords pick the CV subsection:
+###     "invited, lecture" (seminars/colloquia), "invited, minisymposium", or "contributed".
+###     Keywords starting with "invited" also show the talk on the website talks page.
+###   inproceedings entries = conference papers (CV only for now)
+###   addendum field       = CV-only status note such as "under review in ..." (not rendered on the website)
+###   highlight field      = CV-only short label such as Editor's Pick (starred in the CV) (not rendered on the website)
+
 ### Preprints
 
+@unpublished{padovan2026balancing,
+      title={Non-Intrusive Balancing for Data-Driven Model Reduction with Oblique Projections},
+      author={Alberto Padovan},
+      year={2026},
+      month={10},
+      eprint={2610.15219},
+      archivePrefix={arXiv},
+      primaryClass={math-ph},
+      addendum={under review in \textit{Computer Methods in Applied Mechanics and Engineering}},
+}
+
 @unpublished{errico2026gasnitrommodelreductionnonintrusive,
-      title={GasNiTROM: Model Reduction via Non-Intrusive Optimization of Oblique Projection Operators and Guaranteed-Stable Latent-Space Dynamics}, 
+      title={{GasNiTROM}: Model Reduction via Non-Intrusive Optimization of Oblique Projection Operators and Guaranteed-Stable Latent-Space Dynamics},
       author={Cole J. Errico and Alberto Padovan and Daniel J. Bodony},
       year={2026},
+      month={03},
       eprint={2603.21254},
       archivePrefix={arXiv},
       primaryClass={math.NA},
       doi={2603.21254},
+      addendum={under review in \textit{Computer Methods in Applied Mechanics and Engineering}},
+}
+
+### Submitted, not public (CV only)
+
+@misc{jha2026energy,
+      title={The harmonic resolvent operator can expose the fundamental energy-transfer pathways in fluid flows},
+      author={Jha, A. S. and Padovan, Alberto},
+      year={2026},
+      addendum={under review in \textit{Journal of Fluid Mechanics}},
+}
+
+@misc{padovan2026schur,
+      title={A {Green's}-Function-Based {Schur} Preconditioner for the Incompressible Immersed Boundary via Projection Method with Moving and Stationary Bodies},
+      author={Padovan, Alberto and Meo, A.},
+      year={2026},
+      addendum={under review in \textit{Journal of Computational Physics}},
 }
 
 ### Articles
@@ -28,7 +68,7 @@
 
 @article{ZanardiEtAl_PoP2026,
     author = {Zanardi, Ivan and Meini, Alessandro and Padovan, Alberto and Bodony, Daniel J. and Panesi, Marco},
-    title = {Petrov–Galerkin model reduction for collisional–radiative argon plasma},
+    title = {{Petrov}–{Galerkin} model reduction for collisional–radiative argon plasma},
     journal = {Physics of Plasmas},
     volume = {33},
     number = {1},
@@ -39,6 +79,7 @@
     doi = {10.1063/5.0306085},
     eprint = {https://pubs.aip.org/aip/pop/article-pdf/doi/10.1063/5.0306085/20875731/013905_1_5.0306085.pdf},
     file = {ZanardiEtAl_PoP2026.pdf},
+    highlight = {Editor's Pick},
 }
 
 @article{Vollmer_Padovan_Bodony_2025, 
@@ -47,7 +88,8 @@
   DOI={10.1017/jfm.2025.10853}, 
   journal={Journal of Fluid Mechanics}, 
   author={Vollmer, Blaine and Padovan, Alberto and Bodony, Daniel J.}, 
-  year={2025}, 
+  year={2025},
+  month = {10}, 
   pages={A4},
   file={VollmerPadovanBodony_JFM2025.pdf},
 } 
@@ -58,22 +100,24 @@
   volume={900}, 
   DOI={10.1017/jfm.2020.497}, 
   journal={Journal of Fluid Mechanics}, 
-  author={Padovan, Alberto and Otto, Samuel E. and Rowley, Clarence W.}, 
-  year={2020}, 
+  author={Padovan, Alberto and Otto, Samuel E. and Rowley, Clarence W.},
+  year={2020},
+  month={08},
   pages={A14},
+  highlight={Featured in JFM Focus on Fluids},
   file={PadovanOttoRowley_JFM2020.pdf},
 } 
 
 @article{Padovan_Rowley_2022,
   title = {Analysis of the dynamics of subharmonic flow structures via the harmonic resolvent: Application to vortex pairing in an axisymmetric jet},
   author = {Padovan, Alberto and Rowley, Clarence W.},
-  journal = {Phys. Rev. Fluids},
+  journal = {Physical Review Fluids},
   volume = {7},
   issue = {7},
   pages = {073903},
   numpages = {21},
   year = {2022},
-  month = {Jul},
+  month = {07},
   publisher = {American Physical Society},
   doi = {10.1103/PhysRevFluids.7.073903},
   file = {PadovanRowley_PRF2022.pdf},
@@ -87,6 +131,7 @@
   number = {3},
   pages = {A1681-A1702},
   year = {2022},
+  month = {06},
   doi = {10.1137/21M1425815},
   file = {OttoPadovanRowley_SISC2022.pdf},
 }
@@ -99,6 +144,7 @@
   number = {5},
   pages = {A2325-A2355},
   year = {2023},
+  month = {10},
   doi = {10.1137/22M1513228},
   file = {OttoPadovanRowley_SISC2023.pdf},
 }
@@ -107,24 +153,25 @@
   title = {Response of a turbulent separation bubble to zero-net-mass-flux 
     jet perturbations},
   author = {Wu, Wen and Meneveau, Charles and Mittal, Rajat and Padovan, Alberto and Rowley, Clarence W. and Cattafesta, Louis},
-  journal = {Phys. Rev. Fluids},
+  journal = {Physical Review Fluids},
   volume = {7},
   issue = {8},
   pages = {084601},
   numpages = {26},
   year = {2022},
-  month = {Aug},
+  month = {08},
   publisher = {American Physical Society},
   doi = {10.1103/PhysRevFluids.7.084601},
   file = {WuEtAl_PRF2022.pdf},
 }
 
 @article{PadovanEtAl_IJHMT2024,
-  title = {An extended B' formulation for ablating-surface boundary conditions},
+  title = {An extended {$B^\prime$} formulation for ablating-surface boundary conditions},
   journal = {International Journal of Heat and Mass Transfer},
   volume = {218},
   pages = {124770},
   year = {2024},
+  month = {01},
   issn = {0017-9310},
   doi = {https://doi.org/10.1016/j.ijheatmasstransfer.2023.124770},
   author = {Alberto Padovan and Blaine Vollmer and Francesco Panerai 
@@ -134,11 +181,12 @@
 
 @article{Padovan_Rowley_JCP2024,
   title = {Continuous-time balanced truncation for time-periodic 
-    fluid flows using frequential Gramians},
+    fluid flows using frequential {Gramians}},
   journal = {Journal of Computational Physics},
   volume = {496},
   pages = {112597},
   year = {2024},
+  month = {01},
   issn = {0021-9991},
   doi = {https://doi.org/10.1016/j.jcp.2023.112597},
   author = {Alberto Padovan and Clarence W. Rowley},
@@ -152,6 +200,7 @@
   volume = {157},
   pages = {111232},
   year = {2024},
+  month = {04},
   issn = {0894-1777},
   doi = {https://doi.org/10.1016/j.expthermflusci.2024.111232},
   author = {Lorenzo Capponi and Alberto Padovan and Gregory S. Elliott and Marco Panesi 
@@ -167,12 +216,13 @@
   number = {4},
   pages = {3052-3076},
   year = {2024},
+  month = {12},
   doi = {10.1137/24M1628414},
   file = {PadovanVollmerBodony_SIADS2024.pdf},
 }
 
 @article{ZanardiEtAl_JCP2025,
-  title = {Petrov-Galerkin model reduction for thermochemical 
+  title = {{Petrov}-{Galerkin} model reduction for thermochemical 
     nonequilibrium gas mixtures},
   author = {Ivan Zanardi and Alberto Padovan and 
     Daniel J. Bodony and Marco Panesi},
@@ -180,18 +230,20 @@
   volume = {533},
   pages = {113999},
   year = {2025},
+  month = {03},
   issn = {0021-9991},
   doi = {https://doi.org/10.1016/j.jcp.2025.113999},
   file = {ZanardiEtAl_JCP2025.pdf},
 }
 
 @article{PadovanEtAl_SoftwareX2025,
-  title = {Resolvent4py: A parallel Python package for analysis, 
+  title = {{Resolvent4py}: A parallel {Python} package for analysis, 
     model reduction and control of large-scale linear systems},
   journal = {SoftwareX},
   volume = {31},
   pages = {102286},
   year = {2025},
+  month = {08},
   issn = {2352-7110},
   doi = {https://doi.org/10.1016/j.softx.2025.102286},
   author = {Alberto Padovan and Vishal Anantharaman and Clarence W. Rowley and Blaine Vollmer and Tim Colonius and Daniel J. Bodony},
@@ -199,15 +251,85 @@
   file = {resolvent4py_softwareX.pdf},
 }
 
+### Conference papers (CV only for now: the website publications page lists articles and preprints)
+
+@inproceedings{SirmallaEtAl_SciTech2025,
+  author = {Sirmalla, Prathamesh R. and Padovan, Alberto and Munafò, Alessandro and Bodony, Daniel J. and Panesi, Marco},
+  title = {Global Stability Analysis of an {ICP} Plasma Jet},
+  booktitle = {AIAA SCITECH 2025 Forum},
+  note = {AIAA Paper 2025-1316},
+  publisher = {American Institute of Aeronautics and Astronautics},
+  year = {2025},
+  month = {01},
+  doi = {10.2514/6.2025-1316},
+}
+
+@inproceedings{ZanardiEtAl_SciTech2025,
+  author = {Zanardi, Ivan and Padovan, Alberto and Bodony, Daniel J. and Panesi, Marco},
+  title = {{Petrov}-{Galerkin} Model Reduction for Thermochemical Nonequilibrium Gas Mixtures: Application to the {N$_2$+N} System},
+  booktitle = {AIAA SCITECH 2025 Forum},
+  note = {AIAA Paper 2025-2524},
+  publisher = {American Institute of Aeronautics and Astronautics},
+  year = {2025},
+  month = {01},
+  doi = {10.2514/6.2025-2524},
+}
+
 ### Invited talks
+
+@incollection{Coupled_2027,
+  author = {Alberto Padovan},
+  note = {XII International Conference on Coupled Problems in Science and Engineering},
+  title = {Non-Intrusive Balancing for Data-Driven Model Reduction with Oblique Projections},
+  year = {2027},
+  month = {06},
+  keywords = "invited, minisymposium",
+}
+
+@incollection{SIAM_CSE_2027,
+  author = {Alberto Padovan},
+  note = {SIAM Conference on Computational Science and Engineering},
+  title = {Non-intrusive, structure- and stability-preserving model reduction via simultaneous learning of oblique projection operators and latent-space dynamics},
+  year = {2027},
+  month = {02},
+  keywords = "invited, minisymposium",
+}
+
+@incollection{DTE_2027,
+  author = {Alberto Padovan},
+  note = {4th IACM Digital Twins in Engineering (DTE) Conference},
+  title = {Non-intrusive, structure- and stability-preserving model reduction via simultaneous learning of oblique projection operators and latent-space dynamics},
+  year = {2027},
+  month = {03},
+  keywords = "invited, minisymposium",
+}
+
+@incollection{MORe26_2026,
+  author = {Alberto Padovan and Cole J. Errico and Daniel J. Bodony and Federico Cutolo and Irina Tezaur and Anthony Gruber},
+  note = {MORe26 Conference},
+  title = {Non-intrusive, structure- and stability-preserving model reduction via simultaneous learning of oblique projection operators and latent-space dynamics},
+  year = {2026},
+  month = {11},
+  keywords = "contributed",
+}
+
+@incollection{physicsX_2026,
+  author = {Alberto Padovan},
+  note = {PhysicsX Seminar Series},
+  title = {Learning dynamically-optimal, structure- and stability-preserving reduced-order models from data},
+  year = {2026},
+  month = {09},
+  keywords = "invited, lecture",
+}
+
 @incollection{wccm_munich_2026,
-  author = {Alberto Padovan and Jonathan Jaquette and J.D. Mireles-James},
+  author = {Alberto Padovan and Jonathan Jaquette and J. D. Mireles-James},
   note = {17th WCCM ECCOMAS, Munich, Germany},
   title = {Time-periodic spectral manifolds for reduced-order modeling of fluid flows: application to vortex pairing in an axisymmetric jet},
   year = {2026},
-  month = {July},
+  month = {07},
   day = {20},
-  keywords = "invited",
+  keywords = "invited, minisymposium",
 }
 
 @incollection{eccomas_pescara_2025,
@@ -216,31 +338,31 @@
   title = {Data-driven model reduction via non-intrusive optimization
 of projection operators and reduced-order dynamics},
   year = {2025},
-  month = {September},
+  month = {09},
   day = {18},
-  keywords = "invited",
+  keywords = "invited, minisymposium",
 }
 
 @incollection{njit_ms_colloquium_2025,
   author = {Alberto Padovan},
-  note = {Mathematical Sciences Departmental Colloquium, New Jersey Insitute of Technology},
+  note = {Mathematical Sciences Departmental Colloquium, New Jersey Institute of Technology},
   title = {Leveraging oblique projections for model reduction: recent
-advances in Petrov-Galerkin and non-intrusive formulations},
+advances in {Petrov}-{Galerkin} and non-intrusive formulations},
   year = {2025},
-  month = {September},
+  month = {09},
   day = {5},
-  keywords = "invited",
+  keywords = "invited, lecture",
 }
 
 @incollection{sissa_2025,
   author = {Alberto Padovan},
   note = {Applied Mathematics Seminar, SISSA, Trieste, Italy},
   title = {Leveraging oblique projections for model reduction: recent
-advances in Petrov-Galerkin and non-intrusive formulations},
+advances in {Petrov}-{Galerkin} and non-intrusive formulations},
   year = {2025},
-  month = {September},
+  month = {09},
   day = {16},
-  keywords = "invited",
+  keywords = "invited, lecture",
   youtube = {https://youtu.be/-ipz5H7i4tg?si=J9bbdbXBz1_jYuy7&t=83},
 }
 
@@ -249,9 +371,18 @@ advances in Petrov-Galerkin and non-intrusive formulations},
   note = {MAE Fall Colloquium Seminar Series, Cornell University},
   title = {Advances in equation-based and data-driven modeling of fluid flows},
   year = {2025},
-  month = {September},
+  month = {09},
   day = {30},
-  keywords = "invited",
+  keywords = "invited, lecture",
+}
+
+@incollection{vtech_2025,
+  author = {Alberto Padovan},
+  note = {Applied Numerical Analysis seminar, Virginia Tech},
+  title = {Data-driven model reduction via non-intrusive optimization of projection operators and reduced-order dynamics},
+  year = {2025},
+  month = {02},
+  keywords = "invited, lecture",
 }
 
 @incollection{ddps_2024,
@@ -259,7 +390,137 @@ advances in Petrov-Galerkin and non-intrusive formulations},
   note = {Data-Driven Physical Simulations Seminar Series, Lawrence Livermore National Laboratory},
   title = {Data-driven model reduction via non-intrusive optimization of projection operators and reduced-order dynamics},
   year = {2024},
-  month = {July},
-  keywords = "invited",
+  month = {07},
+  keywords = "invited, lecture",
   youtube = {https://youtu.be/DFc03crDVbc?si=ckXgW6RJmiDd8BcY&t=181},
+}
+
+### Other talks (CV only: keywords = "contributed" keeps them off the website's invited-talks list)
+
+@incollection{apsdfd_2024,
+  author = {Alberto Padovan},
+  note = {APS Division of Fluid Dynamics Annual Meeting},
+  title = {Data-driven model reduction via non-intrusive optimization of projection operators and reduced-order dynamics},
+  year = {2024}, month = {11},
+  keywords = "contributed",
+}
+
+@incollection{siam_ds_2025,
+  author = {Alberto Padovan and Daniel J. Bodony},
+  note = {SIAM Conference on Applications of Dynamical Systems},
+  title = {Data-driven model reduction via non-intrusive optimization of projection operators and reduced-order dynamics},
+  year = {2025}, month = {05},
+  keywords = "contributed",
+}
+
+@incollection{ercoftac_2025,
+  author = {Alberto Padovan and Daniel J. Bodony},
+  note = {Data-Driven Fluid Dynamics/2nd ERCOFTAC Workshop on Machine Learning for Fluid Dynamics},
+  title = {Data-driven model reduction via non-intrusive optimization of projection operators and reduced-order dynamics},
+  year = {2025}, month = {04},
+  keywords = "contributed",
+}
+
+@incollection{recovor_2024,
+  author = {Alberto Padovan},
+  note = {Remote Colloquium on Vortex-Dominated Flows (ReCoVor)},
+  title = {Data-driven model reduction via non-intrusive optimization of projection operators and reduced-order dynamics},
+  year = {2024}, month = {10},
+  keywords = "invited, lecture",
+}
+
+@incollection{apsdfd_2023_ablation,
+  author = {Alberto Padovan and Blaine Vollmer and Daniel J. Bodony},
+  note = {APS Division of Fluid Dynamics Annual Meeting},
+  title = {Non-intrusive reduced-order modelling of coupled fluid-material physics at ablating interfaces},
+  year = {2023}, month = {11},
+  keywords = "contributed",
+}
+
+@incollection{apsdfd_2023_preconditioner,
+  author = {Alberto Padovan and R. Frantz and J.-C. Loiseau and Daniel J. Bodony},
+  note = {APS Division of Fluid Dynamics Annual Meeting},
+  title = {A time-domain preconditioner for the resolvent and harmonic resolvent analyses},
+  year = {2023}, month = {11},
+  keywords = "contributed",
+}
+
+@incollection{ablation_workshop_2023,
+  author = {Alberto Padovan and Blaine Vollmer and Marco Panesi and Francesco Panerai and Daniel J. Bodony},
+  note = {13th Ablation Workshop},
+  title = {Advances in physical and data-driven modelling at ablating interfaces: from an extended {$B^\prime$} formulation to optimal reduced-order models},
+  year = {2023}, month = {11},
+  keywords = "contributed",
+}
+
+@incollection{apsdfd_2022,
+  author = {Alberto Padovan and Clarence W. Rowley},
+  note = {APS Division of Fluid Dynamics Annual Meeting},
+  title = {Continuous-time balanced truncation for time-periodic fluid flows using frequential {Gramians}},
+  year = {2022}, month = {11},
+  keywords = "contributed",
+}
+
+@incollection{uiuc_mechse_2022,
+  author = {Alberto Padovan},
+  note = {MechSE Fluid Mechanics Seminar Series, University of Illinois},
+  title = {Analysis, model reduction and control of time-periodic fluid flows},
+  year = {2022}, month = {11},
+  keywords = "invited, lecture",
+}
+
+@incollection{usnctam_2022,
+  author = {Alberto Padovan and Clarence W. Rowley},
+  note = {19th U.S. National Congress on Theoretical and Applied Mechanics},
+  title = {Analysis of the dynamics of subharmonic flow structures via the harmonic resolvent},
+  year = {2022}, month = {06},
+  keywords = "invited, minisymposium",
+}
+
+@incollection{apsdfd_2021,
+  author = {Alberto Padovan and Clarence W. Rowley},
+  note = {APS Division of Fluid Dynamics Annual Meeting},
+  title = {Analysis of the sensitivity of nonlinear time-periodic flows to subharmonic perturbations via the harmonic resolvent},
+  year = {2021}, month = {11},
+  keywords = "contributed",
+}
+
+@incollection{ictam_2021,
+  author = {Alberto Padovan and Clarence W. Rowley},
+  note = {25th International Congress of Theoretical and Applied Mechanics},
+  title = {Input-output analysis of a turbulent separation bubble via the harmonic resolvent},
+  year = {2021}, month = {08},
+  keywords = "contributed",
+}
+
+@incollection{siam_ct_2021,
+  author = {Samuel E. Otto and Alberto Padovan and Clarence W. Rowley},
+  note = {SIAM Conference on Control and its Applications},
+  title = {Optimizing oblique projections for nonlinear systems using trajectories},
+  year = {2021}, month = {07},
+  keywords = "contributed",
+}
+
+@incollection{recovor_2020,
+  author = {Alberto Padovan and Clarence W. Rowley},
+  note = {Remote Colloquium on Vortex-Dominated Flows (ReCoVor)},
+  title = {The harmonic resolvent framework: amplification mechanisms and cross-frequency interactions in time-periodic flows},
+  year = {2020}, month = {09},
+  keywords = "invited, lecture",
+}
+
+@incollection{apsdfd_2019,
+  author = {Alberto Padovan and Clarence W. Rowley and Wen Wu and Charles Meneveau and Rajat Mittal},
+  note = {APS Division of Fluid Dynamics Annual Meeting},
+  title = {Input-output analysis of a turbulent separation bubble about a time-periodic base flow},
+  year = {2019}, month = {11},
+  keywords = "contributed",
+}
+
+@incollection{apsdfd_2018,
+  author = {H. Zhang and Alberto Padovan and Clarence W. Rowley and Wen Wu and Charles Meneveau and Rajat Mittal},
+  note = {APS Division of Fluid Dynamics Annual Meeting},
+  title = {Resolvent and spectral {POD} analyses of a laminar separation bubble},
+  year = {2018}, month = {11},
+  keywords = "contributed",
 }

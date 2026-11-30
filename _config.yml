@@ -73,6 +73,9 @@ scholar:
   sort_by: year, month, day
   order: descending
 
+  # ref.bib also feeds the CV; keep its CV-only fields out of the BibTeX shown on the site
+  bibtex_skip_fields: [abstract, month_numeric, addendum, highlight]
+
   replace_strings: true
   join_strings: true
 
@@ -99,3 +102,5 @@ exclude:
   - switch_theme.sh
   - tags
   - Rakefile
+  # Raw bibliography includes submitted work that is not public yet (it also feeds the CV)
+  - assets/ref.bib
