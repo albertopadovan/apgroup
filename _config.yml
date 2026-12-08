@@ -32,7 +32,6 @@ contact: >
 nav_pages:
   - name: team
   - name: publications
-  - name: talks
   - name: software
 
 include:
